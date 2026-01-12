@@ -1,0 +1,4 @@
+gradio>=3.0
+tensorflow>=2.11
+numpy
+Pillow
